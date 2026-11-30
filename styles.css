@@ -136,6 +136,17 @@ body.menu-open .sidebar {
   letter-spacing: .035em;
 }
 
+.logout-btn{
+    background:#ef4444;
+    color:white;
+    border-color:#ef4444;
+}
+
+.logout-btn:hover{
+    background:#dc2626;
+    border-color:#dc2626;
+}
+
 .nav-caption {
   padding: 20px 11px 9px;
   color: #aeb1d1;
