@@ -8723,3 +8723,565 @@ hint: have locally. This is usually caused by another repository pushing to
 hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026  9:39:05.03 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main c42953d] Dashboard Data Update
+ 1 file changed, 25 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 10:00:02.99 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 78ac19a] Dashboard Data Update
+ 1 file changed, 25 insertions(+)
+fatal: unable to access 'https://github.com/Siyu0816/engineering-dashboard.git/': Empty reply from server
+======================================== 
+Mon 11/30/2026 10:06:22.44 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main f4178cc] Dashboard Data Update
+ 2 files changed, 19 insertions(+), 1 deletion(-)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 10:30:01.87 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 8f3edaa] Dashboard Data Update
+ 1 file changed, 25 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 10:36:22.23 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main d1a3772] Dashboard Data Update
+ 1 file changed, 25 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 11:00:02.53 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main ae2e7aa] Dashboard Data Update
+ 1 file changed, 25 insertions(+)
+fatal: unable to access 'https://github.com/Siyu0816/engineering-dashboard.git/': Empty reply from server
+======================================== 
+Mon 11/30/2026 11:06:22.14 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main a1d20fc] Dashboard Data Update
+ 1 file changed, 18 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 11:30:02.04 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 07e3f94] Dashboard Data Update
+ 1 file changed, 25 insertions(+)
+fatal: unable to access 'https://github.com/Siyu0816/engineering-dashboard.git/': Empty reply from server
+======================================== 
+Mon 11/30/2026 11:36:22.36 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 9844748] Dashboard Data Update
+ 1 file changed, 18 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 12:00:02.86 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main b3f2542] Dashboard Data Update
+ 2 files changed, 26 insertions(+), 1 deletion(-)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 12:06:22.18 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main e49faa7] Dashboard Data Update
+ 1 file changed, 25 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 12:30:01.85 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 328af8b] Dashboard Data Update
+ 1 file changed, 25 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 12:36:22.23 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main c4d9e55] Dashboard Data Update
+ 1 file changed, 25 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 13:00:02.67 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 1af94f6] Dashboard Data Update
+ 1 file changed, 25 insertions(+)
+fatal: unable to access 'https://github.com/Siyu0816/engineering-dashboard.git/': Empty reply from server
+======================================== 
+Mon 11/30/2026 13:06:22.25 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 6c639bb] Dashboard Data Update
+ 1 file changed, 18 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 13:30:02.21 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 5edf037] Dashboard Data Update
+ 2 files changed, 26 insertions(+), 1 deletion(-)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 13:36:22.29 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main c712a3b] Dashboard Data Update
+ 1 file changed, 25 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 14:00:02.57 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 9c8d43c] Dashboard Data Update
+ 1 file changed, 25 insertions(+)
+fatal: unable to access 'https://github.com/Siyu0816/engineering-dashboard.git/': Empty reply from server
+======================================== 
+Mon 11/30/2026 14:06:22.26 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 262004b] Dashboard Data Update
+ 1 file changed, 18 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 14:30:02.46 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 0f54510] Dashboard Data Update
+ 2 files changed, 26 insertions(+), 1 deletion(-)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 14:36:22.54 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main fcfcf67] Dashboard Data Update
+ 1 file changed, 24 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 14:58:30.97 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 2953f9c] Dashboard Data Update
+ 2 files changed, 25 insertions(+), 1 deletion(-)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 15:00:03.26 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 17b6f9f] Dashboard Data Update
+ 1 file changed, 24 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+======================================== 
+Mon 11/30/2026 15:06:24.19 
+^C======================================== 
+Mon 11/30/2026 15:09:21.80 
+Generated dashboard-data.js
+Actual aggregates: 4,181
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,248
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 59,524,781.65 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
+[main 0ec36a0] Dashboard Data Update
+ 2 files changed, 27 insertions(+), 1 deletion(-)
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
