@@ -14453,3 +14453,26 @@ CAPEX projects: 130
 Detailed actual total: 60,050,833.22 CNY
 Excluded rows without a posting period: 32 (54,377,521.55 CNY)
 Budget total: 119,265,168.72 CNY
+[main ab56ba3] Dashboard Data Update
+ 2 files changed, 20 insertions(+), 1 deletion(-)
+remote: Internal Server Error        
+remote: Request ID 6AE5:C5FBF:453ABF:6918D1:6B1A0EC1        
+remote: Time 2026-12-10T02:30:31Z
+To https://github.com/Siyu0816/engineering-dashboard.git
+ ! [remote rejected] main -> main (Internal Server Error)
+error: failed to push some refs to 'https://github.com/Siyu0816/engineering-dashboard.git'
+======================================== 
+Thu 12/10/2026 11:00:02.40 
+Generated dashboard-data.js
+Actual aggregates: 4,267
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,555
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 60,050,833.22 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
