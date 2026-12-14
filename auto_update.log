@@ -15569,3 +15569,22 @@ Traceback (most recent call last):
   File "C:\Users\bais\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 954, in get_handle
     handle = open(handle, ioargs.mode)
 PermissionError: [Errno 13] Permission denied: 'C:\\Users\\bais\\Givaudan International SA\\Engineering - Opex\\Capex\\CJ74.XLSX'
+[main 40b5ef3] Dashboard Data Update
+ 1 file changed, 34 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+   79379ec..40b5ef3  main -> main
+======================================== 
+Mon 12/14/2026  9:12:01.50 
+Generated dashboard-data.js
+Actual aggregates: 4,267
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,555
+Equipment: 93
+Work order status records: 36
+Breakdown records: 107
+Energy months: 87
+CAPEX projects: 130
+Detailed actual total: 60,050,833.22 CNY
+Excluded rows without a posting period: 32 (54,377,521.55 CNY)
+Budget total: 119,265,168.72 CNY
