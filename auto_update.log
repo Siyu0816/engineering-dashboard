@@ -20596,3 +20596,31 @@ Traceback (most recent call last):
   File "C:\Users\bais\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_base.py", line 637, in raise_if_bad_sheet_by_name
     raise ValueError(f"Worksheet named '{name}' not found")
 ValueError: Worksheet named 'CJE0' not found
+[main cbbe988] Dashboard Data Update
+ 1 file changed, 28 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+   051eabd..cbbe988  main -> main
+======================================== 
+Thu 12/24/2026 14:00:02.05 
+Traceback (most recent call last):
+  File "C:\Users\bais\Documents\GitHub\engineering-dashboard\build_data.py", line 1095, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\bais\Documents\GitHub\engineering-dashboard\build_data.py", line 990, in main
+    capex = read_capex_data()
+  File "C:\Users\bais\Documents\GitHub\engineering-dashboard\build_data.py", line 586, in read_capex_data
+    project_frame = pd.read_excel(SOURCE_DIR / "Capex" / "CJE0.xlsx", sheet_name="CJE0")
+  File "C:\Users\bais\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_base.py", line 526, in read_excel
+    data = io._reader.parse(
+        sheet_name=sheet_name,
+    ...<20 lines>...
+        dtype_backend=dtype_backend,
+    )
+  File "C:\Users\bais\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_base.py", line 787, in parse
+    sheet = self.get_sheet_by_name(asheetname)
+  File "C:\Users\bais\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_openpyxl.py", line 706, in get_sheet_by_name
+    self.raise_if_bad_sheet_by_name(name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\bais\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_base.py", line 637, in raise_if_bad_sheet_by_name
+    raise ValueError(f"Worksheet named '{name}' not found")
+ValueError: Worksheet named 'CJE0' not found
