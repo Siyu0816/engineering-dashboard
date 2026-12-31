@@ -26769,3 +26769,22 @@ CAPEX projects: 130
 Detailed actual total: 60,129,560.18 CNY
 Excluded rows without a posting period: 39 (55,587,078.61 CNY)
 Budget total: 119,265,168.72 CNY
+[main 7889233] Dashboard Data Update
+ 1 file changed, 19 insertions(+)
+To https://github.com/Siyu0816/engineering-dashboard.git
+   b48616e..7889233  main -> main
+======================================== 
+Thu 12/31/2026  9:30:03.33 
+Generated dashboard-data.js
+Actual aggregates: 4,281
+Budget aggregates: 191
+Contracts: 23
+Work orders: 29,677
+Equipment: 93
+Work order status records: 36
+Breakdown records: 108
+Energy months: 99
+CAPEX projects: 130
+Detailed actual total: 60,129,560.18 CNY
+Excluded rows without a posting period: 39 (55,587,078.61 CNY)
+Budget total: 119,265,168.72 CNY
